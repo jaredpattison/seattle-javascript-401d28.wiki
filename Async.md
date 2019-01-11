@@ -1,0 +1,15 @@
+### Node FS
+- require('fs') (it is built in)
+- All fs methods have synch or asynch forms
+- Asynch version has no guaranteed ordering so must be nested
+- fs.ReadStream and fs.WriteStream
+- fs functions support passing and receiving paths as strings and buffers
+- readStream.bytesRead - bytes read so far
+- reaStream.path - file path that readstream is reading from
+- writeStream.bytesWritten - bytes written so far
+- writeStream.path - file path that writestream is writing to
+- fs.access(path[,mode], callback) - can test a users permissions for path/dir
+- fs.appendFile(file, data[.options], callback)
+- fs.chown(path, uid, gid, callback) async change owner and group of file
+- fs.exists(path, callback) - checks if path exists
+- fs.mkdirSync(path[,mode])
