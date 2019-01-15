@@ -7,4 +7,8 @@ header.payload.signature
 - - Public claims
 - - Private claims
 - Signature - verifies that the letter wasn't changed
-- 
+- Result is a Header, Payload, and a verifying signature separated by dots and output as Base64-URL
+![Sample JWT](https://cdn.auth0.com/blog/legacy-app-auth/legacy-app-auth-5.png)
+- When a user successfully logs in, a JSON Web Token is returned
+- A valid JWT will grant user access
+- JWT is lighter weight than XMLs
