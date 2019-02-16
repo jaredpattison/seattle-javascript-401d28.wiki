@@ -2,12 +2,12 @@
 import { render } from 'react-dom'
 import Root from './containers/Root'
 
-render(<Root />, document.getElementById('root')) ```
+render(<Root />, document.getElementById('root')) 
 
 
 **Action Creators and Constants**
 actions.js
-`` import fetch from 'cross-fetch'
+import fetch from 'cross-fetch'
 
 export const REQUEST_POSTS = 'REQUEST_POSTS'
 export const RECEIVE_POSTS = 'RECEIVE_POSTS'
@@ -70,11 +70,11 @@ export function fetchPostsIfNeeded(subreddit) {
       return dispatch(fetchPosts(subreddit))
     }
   }
-} `
+} 
 
 **Reducers **
 reducers.js
-` import { combineReducers } from 'redux'
+import { combineReducers } from 'redux'
 import {
   SELECT_SUBREDDIT,
   INVALIDATE_SUBREDDIT,
@@ -139,12 +139,12 @@ const rootReducer = combineReducers({
   selectedSubreddit
 })
 
-export default rootReducer `
+export default rootReducer
 
 **Store**
 configureStore.js
 
-` import { createStore, applyMiddleware } from 'redux'
+import { createStore, applyMiddleware } from 'redux'
 import thunkMiddleware from 'redux-thunk'
 import { createLogger } from 'redux-logger'
 import rootReducer from './reducers'
@@ -157,11 +157,11 @@ export default function configureStore(preloadedState) {
     preloadedState,
     applyMiddleware(thunkMiddleware, loggerMiddleware)
   )
-} `
+} 
 
 **Container Components**
 containers/Root.js
-` import React, { Component } from 'react'
+import React, { Component } from 'react'
 import { Provider } from 'react-redux'
 import configureStore from '../configureStore'
 import AsyncApp from './AsyncApp'
@@ -176,11 +176,11 @@ export default class Root extends Component {
       </Provider>
     )
   }
-} `
+} 
 
 containers/AsyncApp.js
 
-` import React, { Component } from 'react'
+import React, { Component } from 'react'
 import PropTypes from 'prop-types'
 import { connect } from 'react-redux'
 import {
@@ -284,7 +284,7 @@ export default connect(mapStateToProps)(AsyncApp) `
 **Presentation Components**
 components/Picker.js
 
-` import React, { Component } from 'react'
+import React, { Component } from 'react'
 import PropTypes from 'prop-types'
 
 export default class Picker extends Component {
@@ -310,11 +310,11 @@ Picker.propTypes = {
   options: PropTypes.arrayOf(PropTypes.string.isRequired).isRequired,
   value: PropTypes.string.isRequired,
   onChange: PropTypes.func.isRequired
-} `
+} 
 
 components/Posts.js
 
-` import React, { Component } from 'react'
+import React, { Component } from 'react'
 import PropTypes from 'prop-types'
 
 export default class Posts extends Component {
@@ -331,5 +331,5 @@ export default class Posts extends Component {
 
 Posts.propTypes = {
   posts: PropTypes.array.isRequired
-} `
+} 
 ```
