@@ -10,7 +10,10 @@
 - Functional inheritance makes use of a factory function, and then tacks on new properties using concatenative inheritance
 - Functions created for the purpose of extending existing objects are commonly referred to as functional mixins
 - Functional inheritance allows you to use the function closure to encapsulate private data
-
+## Composition Over Class Inheritance
+- Composition is: *Simpler *More expressive *More flexible
+## Stamps
+- Stamps are composable factory functions
 
 
 
