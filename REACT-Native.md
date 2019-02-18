@@ -1,0 +1,13 @@
+## Getting Started
+- `npm install -g expo-cli`
+- `expo init <project name>`
+- `cd <project name>`
+- Install the Expo client app on your iOS or Android phone and connect to the same wireless network as your computer
+- On Android, use the Expo app to scan the QR code from your terminal to open your project
+- On iOS, follow on-screen instructions to get a link
+- Edit app.js - the application should reload automatically once you save your changes
+- It is not possible to include custom native modules beyond the React Native APIs and components that are available in the Expo client app
+- If you need to include your own native code you'll need to "eject" to create your own native build
+- Expo CLI configures your project to use the most recent React Native version that is supported by the Expo client app
+- If you're integrating React Native into an existing project skip Expo CLI and go directly to setting up the native build environment
+- Select "Building Projects with Native Code" above for instructions on configuring a native build environment for React Native
